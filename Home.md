@@ -21,21 +21,25 @@ consistency between the DRS name and the name appearing in their code.
 ### CMIP5 DRS for comparison ###
 
 Atomic datasets are defined by 
-    `activity, `
-    `product,`
-    `institute, `
-    `model, `
-    `experiment, `
-    `data sampling frequency, `
-    `modeling realm,`
-    `variable name, `
-    `MIP table, `
-    `ensemble member, `
-    `version number.`
+
+     activity
+     product
+     institute
+     model
+     experiment
+     data sampling frequency
+     modeling realm
+     variable name
+     MIP table
+     ensemble member
+     version number
+
 with optional extra suffix facets:
-   ` time/period`
-    `geographical subsets and spatial means`
+
+     time/period
+     geographical subsets and spatial means
     
+
 With files named as
     `filename = <variable name>_<MIP table>_<model>_<experiment>_
                <ensemble member>[_<temporal subset>][_<geographical info>].nc`
