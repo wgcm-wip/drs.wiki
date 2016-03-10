@@ -34,12 +34,11 @@ Atomic datasets are defined by
     version number.
 with optional extra suffix facets:
     time/period
-    geograhical subsets and spatial means
+    geographical subsets and spatial means
     
-
 With files named as
-    filename = <variable name>_<MIP table>_<model>_<experiment>_
-               <ensemble member>[_<temporal subset>][_<geographical info>].nc 
+    `filename = <variable name>_<MIP table>_<model>_<experiment>_
+               <ensemble member>[_<temporal subset>][_<geographical info>].nc`
 
 ### SPECS DRS for comparison ###
 
