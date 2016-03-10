@@ -3,6 +3,7 @@
 
 
 
+## Historical Material ##
 
 ### Permitted Characters ###
 
@@ -15,8 +16,6 @@ time, so the permitted characters will be: a-z, A-Z, 0-9, and “-”. In constr
 name” component of the DRS, it is recommended that the “-“ be avoided since hyphens cannot
 be imbedded in Fortran and IDL variable names, and some users would like to maintain
 consistency between the DRS name and the name appearing in their code.
-
-
 
 ### CMIP5 DRS for comparison ###
 
