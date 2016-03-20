@@ -4,12 +4,12 @@ The DRS effectively consists of the components necessary to identify the propert
 
 It consists of three notional components (the parenthetical terms in the following are illustrative and not suggested to be normative in any way):
 
-An experimental definition piece
-What experiment was a simulation run for (project, mip, experiment)
-A simulation response piece
-Details about the simulation (institute, model, ripf)
-Variable pieces
-Properties of the variable stored in the atomic dataset (frequency, variable_name, table_id, geographical or temporal subsetting, etc )
+ * An experimental definition piece
+    * What experiment was a simulation run for (project, mip, experiment)
+ * A simulation response piece
+    * Details about the simulation (institute, model, ripf)
+ * Variable pieces
+    * Properties of the variable stored in the atomic dataset (frequency, variable_name, table_id, geographical or temporal subsetting, etc )
 
 ## Historical Material ##
 
